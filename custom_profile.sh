@@ -29,7 +29,7 @@ alias reSource="source ~/.bashrc"
 alias sysUp='sudo dnf update ; echo "+++ dnf done updating :D" ; flatpak update ; echo "+++ flatpak done updating :D"'
 alias profile='codium ~/.bashrc'
 alias customProfile='codium /mnt/stuff/repos/th3fishMk/fedscripts/custom_profile.sh'
-
+alias work='codium .'
 # Exports
 export PATH="/mnt/stuff/repos/th3fishMk/fedscripts/scripts:$PATH"
 
