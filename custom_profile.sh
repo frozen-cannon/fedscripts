@@ -29,7 +29,14 @@ alias reSource="source ~/.bashrc"
 alias sysUp='sudo dnf update ; echo "+++ dnf done updating :D" ; flatpak update ; echo "+++ flatpak done updating :D"'
 alias profile='codium ~/.bashrc'
 alias customProfile='codium /mnt/stuff/repos/th3fishMk/fedscripts/custom_profile.sh'
-alias work='codium .'
+
+# Coding aliases
+alias work='zed .'
+alias go-frozen-cannon="cd /mnt/stuff/repos/th3fishMk/_orgs/frozen-cannon"
+alias go-th3pool="cd /mnt/stuff/repos/th3fishMk/_orgs/th3pool"
+alias fishing="cd /mnt/stuff/repos/th3fishMk"
+alias biomize="pnpm add -D -E @biomejs/biome"
+
 # Exports
 export PATH="/mnt/stuff/repos/th3fishMk/fedscripts/scripts:$PATH"
 
